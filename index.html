@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Залізо у Толі — Справжній спортзал</title>
+    <style>
+        body {
+            font-family: 'Arial Black', sans-serif;
+            background-color: #1a1a1a;
+            color: #eeeeee;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #d32f2f;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #8b0000;
+        }
+
+        .logo-container {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #ff5252;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            padding: 100px 20px;
+        }
+
+        h1, h2 {
+            text-transform: uppercase;
+            color: #ffffff;
+        }
+
+        .card {
+            background: #262626;
+            padding: 20px;
+            border-left: 5px solid #d32f2f;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            font-size: 0.8rem;
+        }
+
+        /* Стиль для емблеми */
+        .kettlebell-icon {
+            fill: white;
+            width: 80px;
+            height: 80px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <!-- SVG Емблема: Гіря з написом "ТОЛЯ" -->
+        <svg class="kettlebell-icon" viewBox="0 0 100 100">
+            <path d="M30 40 C 30 10, 70 10, 70 40 L 85 40 L 85 90 L 15 90 L 15 40 Z" fill="#222" stroke="white" stroke-width="2"/>
+            <circle cx="50" cy="25" r="15" fill="none" stroke="white" stroke-width="4"/>
+            <text x="50" y="70" font-family="Arial" font-size="12" fill="white" text-anchor="middle" font-weight="bold">ТОЛЯ</text>
+            <rect x="25" y="75" width="50" height="5" fill="#d32f2f" />
+        </svg>
+    </div>
+    <h1>ЗАЛІЗО У ТОЛІ</h1>
+    <p>Тут стають мужиками, а не просто качають прес</p>
+</header>
+
+<nav>
+    <a href="#about">Про нас</a>
+    <a href="#prices">Ціни</a>
+    <a href="#contacts">Де ми є?</a>
+</nav>
+
+<div class="hero">
+    <h2>Ніяких смузі. Тільки метал.</h2>
+    <p>Якщо ти шукаєш кондиціонер та рушники з ароматом лаванди — тобі не сюди.</p>
+</div>
+
+<section id="about">
+    <h2>Про зал</h2>
+    <div class="card">
+        <p>Зал "Залізо у Толі" — це легендарне місце у підвалі на Вишневій. У нас немає черг до дзеркала, зате є штанги, які пам'ятають ще Олімпіаду-80. Дядя Толя особисто стежить, щоб ніхто не сачкував.</p>
+    </div>
+</section>
+
+<section id="prices">
+    <h2>Абонементи</h2>
+    <ul>
+        <li><strong>Разове тренування:</strong> 50 грн (або пачка кави для Толі)</li>
+        <li><strong>Місяць "Суворий":</strong> 400 грн</li>
+        <li><strong>Рік "Кіборг":</strong> 3500 грн + повага від тренерів</li>
+    </ul>
+</section>
+
+<section id="contacts">
+    <h2>Контакти</h2>
+    <div class="card">
+        <p>📍 <strong>Адреса:</strong> ГК "Гаражі", бокс №42 (стукати тричі)</p>
+        <p>📞 <strong>Телефон:</strong> <a href="tel:+380000000000" style="color: #ff5252;">067-123-45-67</a> (дзвонити після обіду)</p>
+        <p>🌐 <strong>Ми в інсті:</strong> <a href="#" style="color: #ff5252;">@zalizo_toly_iron</a></p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2024 Залізо у Толі. Всі права захищені мозолями.
+</footer>
+
+</body>
+</html>
